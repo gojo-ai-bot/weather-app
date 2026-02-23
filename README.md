@@ -2,7 +2,7 @@
 
 A clean, modern weather web app built with plain HTML, CSS, and JavaScript — no frameworks, no build tools, no API key required.
 
-![Screenshot placeholder](https://placehold.co/800x450?text=Weather+App+Screenshot)
+![Weather App Screenshot](screenshot.jpg)
 
 ---
 
@@ -62,10 +62,11 @@ All data is fetched from **[Open-Meteo](https://open-meteo.com/)** — free, no 
 
 ```
 weather-app/
-├── index.html   # App structure & markup
-├── style.css    # Theming with CSS custom properties
-├── app.js       # All app logic (vanilla JS)
-└── README.md    # This file
+├── index.html     # App structure & markup
+├── style.css      # Theming with CSS custom properties
+├── app.js         # All app logic (vanilla JS)
+├── screenshot.jpg # App screenshot
+└── README.md      # This file
 ```
 
 ---
